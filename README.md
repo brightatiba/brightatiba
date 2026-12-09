@@ -40,7 +40,7 @@ I focus on translating security requirements into practical controls, identifyin
 
 | Category | Tools and frameworks |
 |---|---|
-| Governance and risk | ISO/IEC 27001, NIST Cybersecurity Framework, ASD Essential Eight |
+| Governance and risk | ISO/IEC 27001, NIST Cybersecurity Framework |
 | Security control reference | NIST SP 800-53 |
 | Identity and access management | Microsoft Active Directory, AD DS, Group Policy, security groups |
 | Security infrastructure | Windows Server, Windows Defender, Windows Firewall, pfSense, DNS |
