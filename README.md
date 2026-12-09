@@ -75,6 +75,7 @@ I focus on translating security requirements into practical controls, identifyin
 - Developed practical IT and cybersecurity experience within a government environment.
 
 ### University of Tasmania — IT Help Desk Experience
+*March 2024 - May 2024*
 
 - Provided frontline technical assistance to students and staff in computer laboratory environments.
 - Troubleshot hardware, software, printer and network connectivity issues and assisted with user account enquiries.
