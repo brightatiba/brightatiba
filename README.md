@@ -17,7 +17,7 @@ I focus on translating security requirements into practical controls, identifyin
 - Support enterprise security governance and maintain information security policies, standards and procedures.
 - Assess security practices against ISO/IEC 27001 and the NIST Cybersecurity Framework.
 - Identify, assess and document risks, recommend treatments and track remediation actions.
-- Map security requirements to controls and support control implementation and effectiveness reviews.
+- Map security requirements to controls across ISO 27001, NIST CSF, NIST SP 800-53 and CIS Controls, and support control implementation and effectiveness reviews.
 - Conduct access reviews, collect audit evidence and maintain compliance documentation.
 - Support security awareness initiatives and incident documentation.
 
@@ -26,7 +26,7 @@ I focus on translating security requirements into practical controls, identifyin
 | Project | Key deliverables | Repository |
 |---|---|---|
 | Enterprise Security Governance | Governance responsibility matrix | [View project](#) |
-| ISO 27001 and NIST CSF Assessment | Control mapping and gap assessment | [View project](#) |
+| Unified Control Crosswalk & Gap Assessment | Control mapping and gap assessment | [View project](#) |
 | Information Security Policy Development | Policy, standard and procedure samples | [View project](#) |
 | Information Security Risk Management | Risk register, risk matrix and treatment plan | [View project](#) |
 | Security Control Implementation | Control implementation and evidence tracker | [View project](#) |
@@ -40,8 +40,8 @@ I focus on translating security requirements into practical controls, identifyin
 
 | Category | Tools and frameworks |
 |---|---|
-| Governance and risk | ISO/IEC 27001, NIST Cybersecurity Framework |
-| Security control reference | NIST SP 800-53 |
+| Governance and risk | ISO/IEC 27001, NIST Cybersecurity Framework 2.0 |
+| Security control reference | NIST SP 800-53, CIS Critical Security Controls v8 |
 | Identity and access management | Microsoft Active Directory, AD DS, Group Policy, security groups |
 | Security infrastructure | Windows Server, Windows Defender, Windows Firewall, pfSense, DNS |
 | Assessment and documentation | Microsoft Excel, Markdown, GitHub |
