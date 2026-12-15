@@ -26,7 +26,7 @@ I focus on translating security requirements into practical controls, identifyin
 | Project | Key deliverables | Repository |
 |---|---|---|
 | Enterprise Security Governance | Governance responsibility matrix | [View project](#) |
-| Unified Control Crosswalk & Gap Assessment | Control mapping and gap assessment | [View project](#) |
+| Unified Control Crosswalk & Gap Assessment | Control mapping and gap assessment | [View project](https://github.com/brightatiba/Cybersecurity-Control-Mapping-Gap-Assessment) |
 | Information Security Policy Development | Policy, standard and procedure samples | [View project](#) |
 | Information Security Risk Management | Risk register, risk matrix and treatment plan | [View project](#) |
 | Security Control Implementation | Control implementation and evidence tracker | [View project](#) |
