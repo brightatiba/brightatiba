@@ -1,18 +1,22 @@
 # Bright Atiba
 
-**Cybersecurity GRC Analyst**
+**Cybersecurity GRC & Identity and Access Management (IAM) Analyst**
 
-Information Security Governance | Risk Management | Compliance Assurance | Identity and Access Management
+Information Security Governance | Cyber Risk & Compliance | Identity Governance | Access Management | Enterprise Directory Services
 
 [LinkedIn](https://www.linkedin.com/in/brightatiba) · [Email](mailto:brightatiba@gmail.com)
 
 ## Professional Summary
 
-I am a cybersecurity professional with practical experience in information security governance, risk management, compliance assurance, identity and access management, and IT support. My experience includes supporting cybersecurity activities, user access reviews, security control assessments and technical troubleshooting.
+I am a cybersecurity professional with practical experience in information security governance, cyber risk management, compliance assurance, identity and access management (IAM), and IT support. My experience includes enterprise user access reviews, security assessments, Active Directory security and technical support.
 
-I focus on translating security requirements into practical controls, identifying business risks, evaluating control effectiveness and maintaining evidence that supports compliance and audit readiness. My portfolio combines governance and risk management with hands-on technical security implementation and validation.
+My GRC work focuses on assessing cybersecurity risks, mapping security requirements to controls, evaluating control effectiveness and supporting evidence-based compliance and audit readiness. My IAM focus is on identity lifecycle management, role-based access, least privilege, privileged access and auditability across enterprise identity environments.
+
+This portfolio demonstrates how I connect security governance and risk-informed decisions with practical identity and security controls that protect business resources.
 
 ## Core Competencies
+
+### Governance, Risk and Compliance (GRC)
 
 - Support enterprise security governance and maintain information security policies, standards and procedures.
 - Assess security practices against ISO/IEC 27001 and the NIST Cybersecurity Framework.
@@ -21,7 +25,17 @@ I focus on translating security requirements into practical controls, identifyin
 - Conduct access reviews, collect audit evidence and maintain compliance documentation.
 - Support security awareness initiatives and incident documentation.
 
+### Identity and Access Management (IAM)
+
+- Administer user accounts, security groups and enterprise directory services in Microsoft Active Directory, with developing knowledge of Microsoft Entra ID.
+- Define and document joiner, mover and leaver (JML) workflows for provisioning, access changes and deprovisioning.
+- Apply role-based access control (RBAC), least privilege and multifactor authentication (MFA) principles to access control design and assessment.
+- Conduct user access reviews and assess privileged access, supporting access remediation and accountability.
+- Define access request and approval workflows and maintain auditable access review records.
+
 ## Selected Projects
+
+### Governance, Risk and Compliance (GRC)
 
 | Project | Key deliverables | Repository |
 |---|---|---|
@@ -32,9 +46,25 @@ I focus on translating security requirements into practical controls, identifyin
 | Security Control Implementation | Control implementation and evidence tracker | [View project](#) |
 | Access Reviews and Audit Readiness | Access review report and audit evidence checklist | [View project](#) |
 | Security Awareness and Incident Documentation | Awareness materials and incident documentation | [View project](#) |
-| Oscorp Enterprise Cybersecurity GRC Capstone | NIST assessment, gap analysis, risk assessment and remediation roadmap; 16 Pass and 80 Fail results | [View project](https://github.com/brightatiba/Oscorp-Cybersecurity-GRC-Capstone) |
+
+### Identity and Access Management (IAM)
+
+| Project | Key deliverables | Repository |
+|---|---|---|
+| Enterprise Directory Administration | Directory configuration, user and group inventory | [View project](#) |
+| Identity Lifecycle Management | Joiner, mover and leaver workflows; provisioning evidence | [View project](#) |
+| Role-Based Access Control and MFA | RBAC matrix and authentication configuration | [View project](#) |
+| Access Reviews and Privileged Access | Access review report and privileged account register | [View project](#) |
+| Identity Governance | Access request and approval workflow | [View project](#) |
+
+### Integrated GRC and IAM Case Studies
+
+| Project | Key deliverables | Repository |
+|---|---|---|
+| Oscorp Enterprise Cybersecurity GRC Capstone | NIST assessment, gap analysis, risk assessment and remediation roadmap; provisional results of 16 Pass, 80 Fail and 2 N/A | [View project](https://github.com/brightatiba/Oscorp-Cybersecurity-GRC-Capstone) |
 | BlueWave Manufacturing — Active Directory Security & GRC Case Study | Privileged access remediation, Group Policy hardening, network segmentation, risk assessment, control mapping and 22 evidence screenshots | [View project](https://github.com/brightatiba/Active-Directory-Cybersecurity-Lab) |
 
+*Placeholder View project links will be mapped to dedicated repositories as the projects are developed and published. The case studies use fictional organisations and controlled lab environments.*
 
 ## Tools, Technologies and Frameworks
 
@@ -42,19 +72,31 @@ I focus on translating security requirements into practical controls, identifyin
 |---|---|
 | Governance and risk | ISO/IEC 27001, NIST Cybersecurity Framework 2.0 |
 | Security control reference | NIST SP 800-53, CIS Critical Security Controls v8 |
-| Identity and access management | Microsoft Active Directory, AD DS, Group Policy, security groups |
-| Security infrastructure | Windows Server, Windows Defender, Windows Firewall, pfSense, DNS |
+| Enterprise directory services | Microsoft Active Directory, AD DS, Group Policy, security groups |
+| Identity and access governance | RBAC, least privilege, user access reviews, privileged access assessment |
+| IAM concepts and development areas | Microsoft Entra ID, identity lifecycle (JML), MFA, privileged access management (PAM) |
+| Security infrastructure | Windows Server, Microsoft Defender, Windows Firewall, pfSense, DNS |
 | Assessment and documentation | Microsoft Excel, Markdown, GitHub |
-
 
 ## Operational Deliverables
 
-- Security governance and information security policy documentation.
+### Governance, Risk and Compliance (GRC)
+
+- Information security governance, policies, standards and procedures.
 - Asset inventories, business impact assessments, risk registers, risk matrices and risk treatment plans.
 - Control mapping, gap assessments and remediation recommendations.
-- Access review records, privileged access remediation evidence and control validation results.
-- Audit evidence checklists, compliance trackers and security documentation templates.
+- Control validation results, audit evidence checklists and compliance trackers.
 - Security awareness and incident documentation materials as portfolio development areas.
+
+### Identity and Access Management (IAM)
+
+- User provisioning, access change and deprovisioning workflows and records.
+- User access review reports and remediation trackers.
+- Role and permission matrices.
+- Privileged account inventories and privileged access remediation evidence.
+- Access request and approval workflows and auditable records.
+
+*Deliverables include existing professional or lab evidence and planned portfolio artefacts; unpublished items are development areas.*
 
 ## Professional Experience
 
@@ -88,11 +130,16 @@ I focus on translating security requirements into practical controls, identifyin
 
 ## Professional Focus
 
-My professional focus is on risk-informed decision-making, effective security governance, control effectiveness, least-privilege access, business resilience and audit readiness.
+- **GRC:** Risk-informed decision-making, effective security governance, control assurance, regulatory compliance and audit readiness.
+- **IAM:** Secure identity lifecycle management, least privilege, access governance, privileged access and secure authentication.
 
-I am particularly interested in connecting cybersecurity governance requirements with practical technical security controls that protect information assets and support business objectives.
+My goal is to bridge governance and technical identity controls to improve access accountability, reduce cybersecurity risk and support business resilience.
 
-## Connect
+## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/brightatiba)
 - [Email](mailto:brightatiba@gmail.com)
+
+---
+
+*Portfolio evidence is published only with authorisation. Sensitive data, credentials and confidential infrastructure details are excluded. Lab and simulated projects are identified as such in their respective repositories.*
